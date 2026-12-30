@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you reference Rimal-4D or its 4D QD-FMCW autonomous desert mining benchmarks, please cite it as below."
+title: "Rimal-4D: Physics-Grounded 4D Silicon-Photonics QD-FMCW LiDAR Perception and Terrain-Aware Deep MaxEnt IRL for Autonomous Desert Open-Pit Mining"
+type: software
+authors:
+  - family-names: "Alkamil"
+    given-names: "Mutasim Makin"
+    alias: "Eng. Mutasim Makin Alkamil"
+repository-code: "https://github.com/Asoomkamel/rimal-4d-showcase"
+url: "https://mutasim-s-murex.vercel.app/"
+date-released: "2026-12-30"
+version: "2.0.0"
+keywords:
+  - "4D FMCW LiDAR"
+  - "Silicon Photonics"
+  - "Quantum-Dot Laser"
+  - "Autonomous Mining"
+  - "Desert Dust Denoising"
+  - "4D-DustViT"
+  - "Vision Transformer"
+  - "Deep MaxEnt IRL"
+  - "Lorenz-Mie Scattering"
+  - "ROS 2 Jazzy"
+  - "Saudi Vision 2030"
+  - "KAUST"
+abstract: >-
+  Rimal-4D is a physics-grounded 4D Silicon-Photonics QD-FMCW LiDAR (1550 nm, >=30 mW,
+  120x30 deg FOV, <=0.15 deg resolution, coherent dual-return Doppler) simulation, perception,
+  and mixed-fleet trajectory forecasting framework for autonomous desert open-pit mining,
+  combining exact Lorenz-Mie dust optics, ego-compensated 4D denoising (90.9% Dust F1),
+  a lightweight 9-channel 4D-DustViT (67.9 +/- 2.8% 3D Instance F1 across 5 seeds), and
+  real-time Terrain-Aware Deep MaxEnt IRL (1.91 ms/actor).
