@@ -3,13 +3,14 @@ message: "If you reference Rimal-4D or its 4D QD-FMCW autonomous desert mining b
 title: "Rimal-4D: Physics-Grounded 4D Silicon-Photonics QD-FMCW LiDAR Perception and Terrain-Aware Deep MaxEnt IRL for Autonomous Desert Open-Pit Mining"
 type: software
 authors:
-  - family-names: "Alkamil"
+  - family-names: "Al-Kamil"
     given-names: "Mutasim Makin"
-    alias: "Eng. Mutasim Makin Alkamil"
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, Sana'a University, Sana'a, Yemen"
+    email: "Mutasimalkamil@gmail.com"
 repository-code: "https://github.com/Asoomkamel/rimal-4d-showcase"
 url: "https://mutasim-s-murex.vercel.app/"
-date-released: "2026-12-30"
-version: "2.0.0"
+date-released: "2026-12-31"
+version: "2.1.0"
 keywords:
   - "4D FMCW LiDAR"
   - "Silicon Photonics"

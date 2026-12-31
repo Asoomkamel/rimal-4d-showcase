@@ -178,10 +178,10 @@ The full PyTorch + ROS 2 Jazzy + Ubuntu 24.04 codebase and camera-ready `IEEEtra
 
 ```bibtex
 @misc{alkamil2026rimal4d,
-  author       = {Alkamil, Mutasim Makin},
+  author       = {Al-Kamil, Mutasim Makin},
   title        = {Rimal-4D: Physics-Grounded 4D Silicon-Photonics QD-FMCW LiDAR Perception and Terrain-Aware Deep MaxEnt IRL for Autonomous Desert Open-Pit Mining},
   year         = {2026},
-  howpublished = {GitHub Research Showcase},
+  howpublished = {Department of Electrical Engineering, Sana'a University — GitHub Research Showcase},
   url          = {https://github.com/Asoomkamel/rimal-4d-showcase}
 }
 ```
